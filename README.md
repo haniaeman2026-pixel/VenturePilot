@@ -1,204 +1,258 @@
-# VenturePilot AI — Strategic Intelligence Workspace
+# VenturePilot AI
+### Strategic Intelligence & AI-Powered Startup Strategy Platform
 
-A locally runnable, portfolio-grade multi-agent startup strategy advisor built with **FastAPI, LangGraph, Groq, SQLite, and a responsive dark web interface**.
+<p align="center">
+  <strong>Transform startup ideas into structured, data-driven business strategies.</strong>
+</p>
 
-## What the platform does
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/LangGraph-Agent%20Orchestration-1C3C3C?style=for-the-badge" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/Groq-AI%20Engine-F55036?style=for-the-badge" alt="Groq"/>
+  <img src="https://img.shields.io/badge/Status-Development-blue?style=for-the-badge" alt="Development"/>
+</p>
 
-A founder submits a startup idea and a sequential LangGraph workflow coordinates six specialist agents. The refreshed command center includes a terminal-style live execution feed and a dedicated agent activity monitor that display events returned by the running workflow:
+---
 
-1. **Startup Idea Validation** — problem statement, target audience, value proposition, feasibility, assumptions and experiments.
-2. **Market Research** — trends, customer needs, opportunities and TAM/SAM/SOM estimates with explicit assumptions.
-3. **Competitor Analysis** — direct/indirect alternatives, strengths, weaknesses and differentiation hypotheses.
-4. **Business Model** — revenue streams, pricing hypotheses, acquisition, retention and operating metrics.
-5. **Financial Planning** — startup costs, monthly expenses, revenue scenarios, runway and break-even guidance.
-6. **Investor Pitch** — executive summary, value proposition, go-to-market plan, funding recommendation and pitch outline.
+## Overview
 
-The agents share LangGraph state. Results and execution events persist in SQLite. The founder approval gate controls final PDF export and creation of a tokenized share link.
+**VenturePilot AI** is an AI-powered strategic intelligence platform designed to help founders and entrepreneurs evaluate startup ideas, analyze business opportunities, and develop structured startup strategies.
 
-## Workspace modules
+The platform combines specialized AI agents, coordinated workflows, market intelligence, financial analysis, and risk assessment into a unified workspace.
 
-- Command center with workspace analytics and service health.
-- New strategy form and background agent workflow.
-- Live workflow progress with agent states and event log.
-- Dashboard Command Terminal with real workflow event streaming, progress bar, and Pause / Resume / Stop controls.
-- Live Agent Activity monitor showing the current state and latest event for each specialist.
-- Pause, resume and stop controls. Controls take effect between agent tasks; an in-flight provider request is allowed to return.
-- Strategy history with search, reopen and delete.
-- Market intelligence, financial studio and risk center populated from the selected strategy's actual agent outputs.
-- Knowledge base uploads for PDF, DOCX, TXT and Markdown. Extracted text is retrieved locally as context for future runs.
-- Reports center with founder-approved PDF downloads and shareable report pages.
-- Context-aware strategy copilot with persisted per-strategy chat history.
-- Settings for Groq API key, model and temperature.
-- System diagnostics and installed version display.
+Instead of relying on disconnected tools, VenturePilot brings strategic analysis into one coordinated environment.
 
-## Requirements
+## Key Features
 
-- Python 3.10+
-- Windows PowerShell, macOS or Linux
-- Groq API key for live model inference (optional; demo mode works without it)
+- **AI-Powered Strategy Generation** — Turn startup ideas into structured business strategies.
+- **Multi-Agent Intelligence** — Coordinate six specialist AI agents through an organized workflow.
+- **Market Intelligence** — Explore market opportunities and startup validation.
+- **Financial Analysis** — Support business planning with financial insights.
+- **Risk Assessment** — Identify potential business risks and strategic challenges.
+- **Knowledge Base** — Use structured business knowledge resources.
+- **Strategy History** — Keep track of previously generated strategies.
+- **Report Generation** — Generate structured reports for review.
+- **Human Review** — Support human approval before reports are finalized.
+- **Workflow Controls** — Manage workflow execution through the application controls.
 
-## Windows setup
+## AI Technology Stack
 
-Extract the ZIP, open the `ai-startup-strategy-advisor` folder in VS Code, then run:
+| Technology | Purpose |
+|---|---|
+| Python | Core application logic |
+| FastAPI | Backend API |
+| LangGraph | AI workflow orchestration |
+| Groq API | Large language model integration |
+| SQLite | Application data persistence |
+| Pydantic | Data validation |
+| ReportLab | PDF report generation |
+| HTML, CSS, JavaScript | Frontend interface |
 
-```powershell
-py -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-Copy-Item .env.example .env
-python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
-```
+## Multi-Agent Architecture
 
-If PowerShell blocks environment activation, run this in the current terminal and activate again:
+VenturePilot uses a coordinated multi-agent architecture to organize strategic analysis.
 
-```powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\.venv\Scripts\Activate.ps1
-```
+The workflow is designed around six specialist agents.
 
-Or run the included setup script:
+Each agent contributes to a different part of the startup strategy process, while the orchestration layer coordinates their execution.
 
-```powershell
-.\run_windows.ps1
-```
+**Core workflow components:**
+- Agent coordination
+- Strategy workflow management
+- Shared application state
+- Business knowledge resources
+- Report generation
+- Human review and workflow controls
 
-Open:
-- Dashboard: http://127.0.0.1:8000
-- API documentation: http://127.0.0.1:8000/docs
-- Health check: http://127.0.0.1:8000/api/health
+## Platform Modules
 
-## macOS / Linux
+| Module | Description |
+|---|---|
+| Command Center | Main strategic intelligence workspace |
+| Agent Network | Overview of the specialist agent system |
+| Market Intelligence | Market research and opportunity analysis |
+| Financial Studio | Financial planning and analysis |
+| Risk Center | Business risk assessment |
+| Knowledge Base | Startup and business reference material |
+| Reports Center | Generated strategy reports |
+| Strategy History | Previously saved strategies |
+| Settings | Application configuration |
 
-```bash
-chmod +x run_mac_linux.sh
-./run_mac_linux.sh
-```
-
-## Configure Groq
-
-The easiest method is **Settings → Groq configuration** in the app. You can also edit `.env`:
-
-```env
-GROQ_API_KEY=your_actual_groq_api_key
-GROQ_MODEL=openai/gpt-oss-20b
-TEMPERATURE=0.25
-```
-
-Restart the server after editing `.env` manually. The application never sends the stored key back to the browser; the settings page only shows a masked indicator.
-
-If your Groq account does not have access to the configured model, choose an available model in Settings. Without a key, the full workflow can be tested in demo mode. Demo output is illustrative and is not live AI research.
-
-## Refreshed command center
-
-The dashboard now places the live execution terminal and six-agent activity monitor directly below the workspace metrics. The terminal is populated from the strategy status API; it does not generate pretend AI output. Start a strategy to see real workflow events. Pause / Resume / Stop buttons call the existing workflow-control API and retain its cooperative agent-boundary behaviour.
-
-## How to test the application
-
-1. Open **New strategy** and enter a startup idea with at least 20 characters.
-2. Click **Launch agent workflow**.
-3. Watch the six agent cards and event log update while the background workflow runs.
-4. Test Pause / Resume / Stop. These controls are cooperative and take effect at agent boundaries; they do not interrupt an active network request.
-5. Open each specialist finding and inspect the output.
-6. Add optional review notes and click **Approve strategy**.
-7. Click **Download PDF** or **Share report**. Share links are bearer links: anyone with the link can view that report.
-8. Reopen the saved run from **Strategy history**.
-9. Upload a PDF, DOCX, TXT or Markdown document in **Knowledge base**; it will be included in local retrieval context for subsequent strategy runs.
-10. Open **System & updates** to inspect service health and the installed application version.
-
-## API endpoints
-
-| Method | Endpoint | Purpose |
-|---|---|---|
-| GET | `/api/health` | API and AI provider status |
-| GET | `/api/analytics` | Workspace counts |
-| GET | `/api/agents` | Agent directory |
-| POST | `/api/strategy/start` | Start background multi-agent workflow |
-| POST | `/api/strategy` | Synchronous compatibility endpoint |
-| GET | `/api/strategy/{id}/status` | Live workflow state and events |
-| POST | `/api/strategy/{id}/control/{pause\\|resume\\|cancel}` | Cooperative workflow controls |
-| GET | `/api/sessions` | Search/list history |
-| GET | `/api/sessions/{id}` | Session payload and event log |
-| POST | `/api/sessions/{id}/save` | Mark as saved in history |
-| DELETE | `/api/sessions/{id}` | Delete a strategy |
-| POST | `/api/sessions/{id}/approval` | Approve or reject final report |
-| POST | `/api/sessions/{id}/revision` | Save revision notes |
-| GET/POST | `/api/sessions/{id}/chat` | Strategy copilot and chat history |
-| GET | `/api/sessions/{id}/report.pdf` | Download approved PDF |
-| POST | `/api/sessions/{id}/share` | Create share token |
-| GET | `/shared/{token}` | View shared report |
-| GET/POST/DELETE | `/api/knowledge...` | Manage knowledge documents |
-| GET/PUT | `/api/settings` | Read/update AI configuration |
-| GET | `/api/system` | System diagnostics |
-
-## Architecture
-
-```mermaid
-flowchart TD
-    A[Founder Workspace] --> B[FastAPI]
-    B --> C[Background Workflow Controller]
-    C --> D[LangGraph Shared State]
-    D --> E[Idea Validation Agent]
-    E --> F[Market Research Agent]
-    F --> G[Competitor Agent]
-    G --> H[Business Model Agent]
-    H --> I[Financial Planning Agent]
-    I --> J[Investor Pitch Agent]
-    K[Knowledge Base] --> D
-    D --> L[SQLite Sessions and Events]
-    J --> M[Founder Approval Gate]
-    M --> N[PDF Report and Share Link]
-```
-
-## Project structure
+## Project Architecture
 
 ```text
-ai-startup-strategy-advisor/
+VenturePilot/
+│
 ├── app/
+│   ├── __init__.py
+│   ├── main.py
 │   ├── agents.py
 │   ├── config.py
 │   ├── controls.py
 │   ├── database.py
 │   ├── knowledge.py
-│   ├── main.py
 │   ├── report.py
 │   ├── schemas.py
 │   ├── state.py
 │   └── workflow.py
+│
 ├── frontend/
 │   ├── index.html
 │   ├── styles.css
 │   └── app.js
+│
 ├── knowledge_base/
-├── uploads/
+│   ├── financial_basics.md
+│   ├── market_sizing.md
+│   └── startup_validation.md
+│
 ├── data/
+├── uploads/
 ├── tests/
+│   └── test_core.py
+│
 ├── .env.example
+├── .gitignore
 ├── requirements.txt
 ├── ARCHITECTURE.md
+├── run_windows.ps1
+├── run_mac_linux.sh
 └── README.md
 ```
 
-## Data, security and production notes
+## Getting Started
 
-- SQLite and uploaded knowledge files are stored locally.
-- `.env`, the database, and uploaded user documents are excluded from Git by `.gitignore`.
-- Share links are bearer links. Do not share sensitive business data through public links.
-- This portfolio build does not include user authentication, tenant isolation, encryption-at-rest, rate limiting, managed backups or security auditing.
-- The local knowledge retriever is a lightweight lexical retrieval implementation, not a hosted vector database. It is suitable for a local demo and can be replaced with Chroma/FAISS for larger corpora.
-- Market and competitor analysis is not live web research unless separately connected to verified data sources. The agents are instructed to label assumptions rather than invent citations.
-- Financial projections are illustrative planning scenarios, not investment advice.
-- Pause, resume and stop are cooperative controls at agent boundaries. A provider request already in progress is not forcefully terminated.
-- The Updates page reports the installed version and system health; it does not self-modify project source files.
+### 1. Clone the Repository
 
-## Assignment submission checklist
+```bash
+git clone https://github.com/haniaeman2026-pixel/VenturePilot.git
+cd VenturePilot
+```
 
-- [ ] Run the app and test all six agents in Groq mode.
-- [ ] Test demo mode with no API key.
-- [ ] Approve a strategy and download a PDF.
-- [ ] Create and open a share link.
-- [ ] Upload and remove a knowledge document.
-- [ ] Verify strategy history, search, reopen and delete.
-- [ ] Capture screenshots and record a 3–5 minute demo.
-- [ ] Push the repository to GitHub.
-- [ ] Prepare an 8–10 slide presentation.
+### 2. Create a Virtual Environment
+
+**Windows PowerShell:**
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+**macOS / Linux:**
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+### 3. Install Dependencies
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+### 4. Configure Environment Variables
+
+Create a local `.env` file using `.env.example` as a reference.
+
+```env
+GROQ_API_KEY=your_groq_api_key_here
+```
+
+Add any additional configuration required by your local application settings.
+
+**Security:** Never commit your real API keys or `.env` file to GitHub.
+
+### 5. Run the Application
+
+Start the backend:
+
+```bash
+python -m uvicorn app.main:app --reload
+```
+
+Open the API documentation:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+Open the frontend using the local serving method configured for the project.
+
+## Testing
+
+Run the project's tests with:
+
+```bash
+python -m pytest tests/
+```
+
+Check the API documentation to explore the available backend endpoints.
+
+## Screenshots
+
+### Command Center
+
+Add your latest dashboard screenshot here:
+
+```text
+docs/screenshots/command-center.png
+```
+
+Example Markdown:
+
+```markdown
+![VenturePilot AI Command Center](docs/screenshots/command-center.png)
+```
+
+### Agent Network
+
+Add an agent network screenshot here when available.
+
+### Strategy Reports
+
+Add a generated report preview here when available.
+
+## Security
+
+- Store API credentials in local environment variables.
+- Keep `.env` excluded from version control.
+- Never publish active API keys or private credentials.
+- Review generated business strategies before making real-world decisions.
+
+## Project Goals
+
+VenturePilot aims to make startup strategy development more structured, accessible, and efficient through coordinated AI workflows.
+
+The platform brings together:
+- Strategic business analysis
+- Multi-agent AI coordination
+- Market and financial intelligence
+- Risk-aware planning
+- Structured reporting
+
+## Future Enhancements
+
+- Enhanced real-time agent activity monitoring
+- More detailed strategy analytics
+- Advanced report customization
+- Expanded market intelligence capabilities
+- Improved workflow visualization
+- Additional business intelligence integrations
+
+## License
+
+This project is currently maintained as a development project. A formal open-source license can be added when the distribution terms are finalized.
+
+---
+
+<p align="center">
+  <strong>VenturePilot AI</strong><br/>
+  Strategic Intelligence for the Next Generation of Startups
+</p>
+
+<p align="center">
+  Developed by <strong>Hania Eman</strong>
+</p>
