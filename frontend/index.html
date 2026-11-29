@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VenturePilot AI · Strategic Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="#" data-page="overview"><span class="brand-mark">V</span><span><b>venturepilot</b><small>STRATEGIC INTELLIGENCE</small></span></a>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="main-nav">
+    <button class="nav-item active" data-page="overview"><i>◫</i> Command center</button>
+    <button class="nav-item" data-page="new"><i>＋</i> New strategy</button>
+    <button class="nav-item" data-page="agents"><i>⌘</i> Agent network <span class="nav-count">06</span></button>
+    <button class="nav-item" data-page="history"><i>◷</i> Strategy history</button>
+    <div class="nav-label nav-gap">INTELLIGENCE</div>
+    <button class="nav-item" data-page="market"><i>⌁</i> Market intelligence</button>
+    <button class="nav-item" data-page="finance"><i>▥</i> Financial studio</button>
+    <button class="nav-item" data-page="risk"><i>◇</i> Risk center</button>
+    <button class="nav-item" data-page="knowledge"><i>▤</i> Knowledge base</button>
+    <div class="nav-label nav-gap">DELIVER</div>
+    <button class="nav-item" data-page="reports"><i>▧</i> Reports center</button>
+    <button class="nav-item" data-page="settings"><i>⚙</i> Settings</button>
+    <button class="nav-item" data-page="updates"><i>↻</i> System & updates</button>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="connection-card"><span class="pulse" id="connection-dot"></span><div><b id="connection-title">Connecting…</b><small id="connection-sub">Checking AI services</small></div></div>
+    <div class="profile"><span class="avatar">VP</span><span><b>Founder workspace</b><small>Local environment · v2.0</small></span><span class="profile-more">•••</span></div>
+  </div>
+</aside>
+
+<main class="main">
+<header class="topbar">
+  <div><div class="crumb">VENTUREPILOT <span>/</span> <b id="page-crumb">COMMAND CENTER</b></div><h1 id="page-title">Command center</h1></div>
+  <div class="top-actions"><span class="secure-tag"><i></i> LOCAL WORKSPACE</span><button class="btn btn-primary" data-page="new">＋ New strategy</button></div>
+</header>
+
+<section class="page active" id="page-overview">
+  <div class="hero">
+    <div class="hero-copy"><span class="eyebrow">STRATEGIC INTELLIGENCE WORKSPACE</span>
+      <h2>Turn your next idea<br>into a <em>clear strategy.</em></h2>
+      <p>Six specialist AI agents. One coordinated workflow. Decisions backed by structured analysis.</p>
+      <button class="btn btn-light" data-page="new">Build a strategy <b>↗</b></button>
+    </div>
+    <div class="orbit-visual"><div class="orbit-ring ring-a"></div><div class="orbit-ring ring-b"></div><div class="orbit-ring ring-c"></div><div class="orbit-core">VP</div>
+      <span class="orbit-node n1">01</span><span class="orbit-node n2">02</span><span class="orbit-node n3">03</span><span class="orbit-node n4">04</span><span class="orbit-node n5">05</span><span class="orbit-node n6">06</span>
+    </div>
+    <div class="hero-foot"><span>LANGGRAPH ORCHESTRATION</span><span>GROQ-POWERED ANALYSIS</span><span>HUMAN-APPROVED REPORTS</span></div>
+  </div>
+  <div class="section-heading"><div><span class="eyebrow">WORKSPACE SNAPSHOT</span><h2>Intelligence overview</h2></div><span class="muted" id="last-refresh">Updated just now</span></div>
+  <div class="metric-grid">
+    <article class="metric"><div class="metric-label">TOTAL STRATEGIES <span>↗</span></div><strong id="metric-total">0</strong><small>Saved in this workspace</small></article>
+    <article class="metric"><div class="metric-label">APPROVED REPORTS <span>✓</span></div><strong id="metric-approved">0</strong><small>Founder-reviewed strategies</small></article>
+    <article class="metric"><div class="metric-label">ACTIVE WORKFLOWS <span>◌</span></div><strong id="metric-running">0</strong><small>Agent teams in progress</small></article>
+    <article class="metric"><div class="metric-label">AI ENGINE <span>✦</span></div><strong class="metric-word" id="metric-engine">DEMO</strong><small id="metric-model">Configure Groq in settings</small></article>
+  </div>
+  <section class="live-command-grid" aria-label="Live agent command center">
+    <article class="panel command-terminal-panel">
+      <div class="panel-head command-head"><div><span class="eyebrow">LIVE ORCHESTRATION</span><h3>⌁ Command Terminal — Live Execution</h3><p class="terminal-caption">Actual workflow events from your six LangGraph agents</p></div><div class="workflow-controls"><span class="engine-tag" id="overview-live-state">IDLE</span><button class="btn btn-mini" id="overview-pause-btn" disabled>Ⅱ Pause</button><button class="btn btn-mini" id="overview-resume-btn" disabled>▶ Resume</button><button class="btn btn-mini danger" id="overview-stop-btn" disabled>■ Stop</button></div></div>
+      <div class="terminal-window"><div class="terminal-topline"><span></span><span></span><span></span><b>venturepilot · agent-runtime</b><small id="overview-terminal-clock">LIVE FEED</small></div><div class="terminal-output" id="overview-event-log"><div class="terminal-welcome"><b>VENTUREPILOT AI TERMINAL</b><span>Waiting for a strategy workflow. Start a new strategy to stream real agent events here.</span><code>$ venturepilot --status</code><code class="terminal-ok">✓ API workspace ready · LangGraph orchestration available</code></div></div></div>
+      <div class="terminal-progress"><div><span class="live-dot"></span><b id="overview-progress-label">No active execution</b></div><div class="progress-track"><span id="overview-progress-fill"></span></div><strong id="overview-progress-value">0%</strong></div>
+    </article>
+    <aside class="panel live-activity-panel"><div class="panel-head"><div><span class="eyebrow">MULTI-AGENT MONITOR</span><h3>Live Agent Activity</h3></div><span class="live-indicator"><i></i> LIVE</span></div><div class="activity-list" id="overview-agent-activity"><div class="activity-empty">Six specialist agents will appear here when a workflow starts.</div></div><button class="btn btn-ghost" data-page="agents">Open agent network →</button></aside>
+  </section>
+  <div class="two-col">
+    <article class="panel"><div class="panel-head"><div><span class="eyebrow">RECENT WORK</span><h3>Strategy activity</h3></div><button class="link-btn" data-page="history">View all ↗</button></div><div id="overview-history" class="empty-state">No strategies yet. Start with a new idea.</div></article>
+    <article class="panel opportunity-panel"><div class="panel-head"><div><span class="eyebrow">SYSTEM STATUS</span><h3>Workspace health</h3></div><span class="status-chip online">OPERATIONAL</span></div><div class="health-list">
+      <div><span>API service</span><b id="health-api">Checking</b></div><div><span>Database</span><b id="health-db">SQLite</b></div><div><span>Knowledge sources</span><b id="health-kb">3 bundled</b></div><div><span>Agent orchestration</span><b>LangGraph</b></div>
+    </div><button class="btn btn-ghost" data-page="updates">Open system diagnostics →</button></article>
+  </div>
+</section>
+
+<section class="page" id="page-new">
+  <div class="page-intro"><div><span class="eyebrow">OPPORTUNITY BRIEF</span><h2>Define the opportunity.</h2><p>Provide enough context for the agent team to create a useful first-pass strategy.</p></div><span class="step-tag">01 <i>/</i> BRIEF</span></div>
+  <form id="strategy-form" class="panel form-panel">
+    <label class="field full"><span>Startup idea <em>REQUIRED</em></span><textarea id="idea" required minlength="20" maxlength="5000" placeholder="Describe the product or service, the customer problem, and why your solution is different…"></textarea><small>Minimum 20 characters. Specific customer problems produce better analysis.</small></label>
+    <div class="form-grid">
+      <label class="field"><span>Industry</span><input id="industry" value="Technology" placeholder="e.g. HealthTech"></label>
+      <label class="field"><span>Target customer</span><input id="target" placeholder="e.g. Independent clinics"></label>
+      <label class="field"><span>Launch geography</span><input id="location" value="Pakistan"></label>
+      <label class="field"><span>Available startup budget</span><div class="input-row"><input id="budget" type="number" min="0" value="15000"><select id="currency"><option>USD</option><option>PKR</option><option>GBP</option><option>EUR</option></select></div></label>
+      <label class="field full"><span>Founder experience <small>OPTIONAL</small></span><input id="experience" placeholder="Skills, industry experience, team strengths…"></label>
+    </div>
+    <div class="form-actions"><div class="privacy-note">◈ Your strategy is stored in your local SQLite workspace.</div><button class="btn btn-primary btn-large" type="submit" id="run-btn">Launch agent workflow <b>→</b></button></div>
+  </form>
+  <div class="agent-preview"><span class="eyebrow">YOUR SPECIALIST TEAM</span><div id="new-agent-preview"></div></div>
+</section>
+
+<section class="page" id="page-results">
+  <div class="page-intro result-intro"><div><span class="eyebrow">STRATEGY WORKSPACE</span><h2 id="result-title">Strategy analysis</h2><p id="result-subtitle">Your specialist team findings.</p></div><span id="result-status" class="status-chip review">AWAITING REVIEW</span></div>
+  <div class="workflow-panel panel"><div class="panel-head"><div><span class="eyebrow">LANGGRAPH ORCHESTRATION</span><h3>Live agent execution</h3></div><div class="workflow-controls"><span class="engine-tag" id="result-mode">DEMO MODE</span><button class="btn btn-mini" id="pause-btn">Ⅱ Pause</button><button class="btn btn-mini" id="resume-btn" disabled>▶ Resume</button><button class="btn btn-mini danger" id="cancel-btn">■ Stop</button></div></div><div class="progress-line"><span id="progress-fill"></span></div><div class="agent-track" id="agent-track"></div><div class="event-log" id="event-log"><span class="muted">Waiting for agent activity…</span></div></div>
+  <div class="result-toolbar"><span class="eyebrow">SPECIALIST FINDINGS</span><div><button class="btn btn-mini" id="save-history-btn">☆ Save to history</button><button class="btn btn-mini" id="share-btn" disabled>↗ Share report</button><button class="btn btn-mini btn-primary" id="download-btn" disabled>↓ Download PDF</button></div></div>
+  <div class="results-grid" id="result-cards"></div>
+  <div class="panel review-box"><div><span class="eyebrow">FOUNDER DECISION GATE</span><h3>Review and approve the strategy</h3><p>Approval unlocks the final PDF report and shareable report link.</p></div><div class="review-actions"><textarea id="review-notes" placeholder="Optional review notes or changes requested…"></textarea><div><button class="btn btn-outline" id="changes-btn">Request changes</button><button class="btn btn-primary" id="approve-btn">Approve strategy ✓</button></div></div><div class="fine-print">Strategic planning support only. Independently validate market claims, competitor information, and financial assumptions.</div></div>
+  <article class="panel chat-panel"><div class="panel-head"><div><span class="eyebrow">STRATEGY COPILOT</span><h3>Ask the advisor</h3></div><span class="engine-tag">CONTEXT-AWARE CHAT</span></div><div id="chat-messages" class="chat-messages"><div class="chat-empty">Ask a follow-up question about this strategy. Conversation history is saved with the strategy.</div></div><form id="chat-form" class="chat-form"><input id="chat-input" maxlength="4000" placeholder="Ask about your go-to-market plan, risks or financial assumptions…" required><button class="btn btn-primary" type="submit">Send ↗</button></form></article>
+</section>
+
+<section class="page" id="page-agents">
+  <div class="page-intro"><div><span class="eyebrow">SPECIALIST NETWORK</span><h2>Six agents. One shared strategy.</h2><p>Each agent owns a defined responsibility in the startup decision workflow.</p></div></div>
+  <div class="agent-directory" id="agent-directory"></div>
+  <article class="panel"><div class="panel-head"><div><span class="eyebrow">EXECUTION MONITOR</span><h3>Latest agent activity</h3></div><span class="muted">Selected strategy</span></div><div id="agent-live-log" class="empty-state">Run a strategy to inspect live agent activity.</div></article>
+</section>
+
+<section class="page" id="page-history">
+  <div class="page-intro"><div><span class="eyebrow">PERSISTENT WORKSPACE</span><h2>Strategy history</h2><p>Search, reopen, download or remove saved strategy runs.</p></div><button class="btn btn-primary" data-page="new">＋ New strategy</button></div>
+  <div class="panel"><div class="history-tools"><input id="history-search" placeholder="Search startup ideas…"><span id="history-count" class="muted"></span></div><div id="history-list" class="history-list"></div></div>
+</section>
+
+<section class="page" id="page-market">
+  <div class="page-intro"><div><span class="eyebrow">MARKET INTELLIGENCE</span><h2>Market opportunity analysis.</h2><p>Review market trends, customer needs, TAM/SAM/SOM assumptions and competitive positioning.</p></div><span class="status-chip neutral" id="market-context">NO STRATEGY SELECTED</span></div>
+  <div id="market-content" class="insight-grid"><div class="panel empty-state">Open a strategy from history or run a new analysis to populate market intelligence.</div></div>
+</section>
+
+<section class="page" id="page-finance">
+  <div class="page-intro"><div><span class="eyebrow">FINANCIAL INTELLIGENCE</span><h2>Financial studio.</h2><p>Explore startup costs, monthly operating assumptions, revenue scenarios and runway.</p></div><span class="status-chip neutral" id="finance-context">NO STRATEGY SELECTED</span></div>
+  <div id="finance-content" class="insight-grid"><div class="panel empty-state">Financial outputs will appear here after a strategy run.</div></div>
+</section>
+
+<section class="page" id="page-risk">
+  <div class="page-intro"><div><span class="eyebrow">DECISION SUPPORT</span><h2>Risk intelligence center.</h2><p>Surface operational, market, adoption and financial risks with mitigation actions.</p></div></div>
+  <div id="risk-content" class="insight-grid"><div class="panel empty-state">Run a strategy to generate risk findings and mitigation recommendations.</div></div>
+</section>
+
+<section class="page" id="page-knowledge">
+  <div class="page-intro"><div><span class="eyebrow">RETRIEVAL-AUGMENTED GENERATION</span><h2>Knowledge base.</h2><p>Add business documents to provide contextual references to your strategy agents.</p></div><span class="status-chip online">LOCAL INDEX</span></div>
+  <div class="panel upload-panel"><div class="upload-icon">⇧</div><div><h3>Upload knowledge documents</h3><p>Supported: PDF, DOCX, TXT and Markdown · Maximum 12 MB per file.</p></div><label class="btn btn-primary upload-button">Choose files<input type="file" id="knowledge-file" accept=".pdf,.docx,.txt,.md" hidden></label></div>
+  <div class="panel"><div class="panel-head"><div><span class="eyebrow">AVAILABLE SOURCES</span><h3>Indexed documents</h3></div><span class="muted" id="knowledge-count">0 sources</span></div><div id="knowledge-list" class="history-list"></div></div>
+</section>
+
+<section class="page" id="page-reports">
+  <div class="page-intro"><div><span class="eyebrow">DELIVERABLES</span><h2>Reports center.</h2><p>Access founder-approved strategy reports, download PDFs and create share links.</p></div></div>
+  <div id="reports-list" class="history-list panel"></div>
+</section>
+
+<section class="page" id="page-settings">
+  <div class="page-intro"><div><span class="eyebrow">WORKSPACE CONFIGURATION</span><h2>Settings.</h2><p>Configure the AI provider and analysis behaviour for this local workspace.</p></div></div>
+  <form id="settings-form" class="panel settings-panel">
+    <div class="settings-section"><span class="eyebrow">AI PROVIDER</span><h3>Groq configuration</h3><p>Your API key is stored in the local .env file and is never returned to the browser.</p>
+      <label class="field"><span>Groq API key <small id="key-state">NOT CONFIGURED</small></span><input id="api-key" type="password" autocomplete="new-password" placeholder="Enter a new API key to replace the saved key"></label>
+      <label class="field"><span>Model</span><input id="model-name" value="openai/gpt-oss-20b"></label>
+      <label class="field"><span>Temperature <b id="temperature-value">0.25</b></span><input id="temperature" type="range" min="0" max="1.5" step="0.05" value="0.25"></label>
+    </div>
+    <div class="form-actions"><span class="privacy-note">API key is masked after saving.</span><button class="btn btn-primary" type="submit">Save configuration ✓</button></div>
+  </form>
+</section>
+
+<section class="page" id="page-updates">
+  <div class="page-intro"><div><span class="eyebrow">PLATFORM OPERATIONS</span><h2>System & updates.</h2><p>Inspect service health, local dependencies and application version.</p></div><button class="btn btn-outline" id="refresh-system">↻ Refresh diagnostics</button></div>
+  <div class="metric-grid system-metrics"><article class="metric"><div class="metric-label">API STATUS</div><strong class="metric-word" id="sys-api">Checking</strong><small>FastAPI service</small></article><article class="metric"><div class="metric-label">DATABASE</div><strong class="metric-word" id="sys-db">SQLite</strong><small>Persistent local storage</small></article><article class="metric"><div class="metric-label">KNOWLEDGE SOURCES</div><strong id="sys-kb">0</strong><small>Indexed documents</small></article><article class="metric"><div class="metric-label">VERSION</div><strong class="metric-word" id="sys-version">2.0.0</strong><small>VenturePilot AI</small></article></div>
+  <article class="panel update-note"><span class="eyebrow">RELEASE CHANNEL</span><h3>Local portfolio build</h3><p>This workspace reports its installed version and service health. Application upgrades are installed by replacing project files with a verified release; the app does not silently overwrite your source code.</p><div class="health-list"><div><span>Agent orchestration</span><b>LangGraph</b></div><div><span>AI provider</span><b id="sys-ai">Checking</b></div><div><span>Report engine</span><b>ReportLab PDF</b></div><div><span>Storage</span><b>SQLite + local files</b></div></div></article>
+</section>
+
+<footer><span>VENTUREPILOT AI</span><span>Strategic intelligence for ambitious founders</span><span>LOCAL PORTFOLIO BUILD · 2026</span></footer>
+</main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="/app.js"></script>
+</body></html>
