@@ -1,37 +1,36 @@
-&#x20;\<div align="center">
 
-\<!-- ANIMATED PROJECT BANNER -->
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:07111F,25:142D4E,55:275D75,80:3B9C9A,100:67E8D1&text=VenturePilot&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=STRATEGIC%20INTELLIGENCE%20PLATFORM&descSize=17&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:07111F,25:142D4E,55:275D75,80:3B9C9A,100:67E8D1\&text=VenturePilot\&fontSize=65\&fontColor=FFFFFF\&fontAlignY=38\&desc=STRATEGIC%20INTELLIGENCE%20PLATFORM\&descSize=17\&descAlignY=60\&animation=fadeIn)" />
+<!-- ANIMATED PROJECT BANNER -->
 
-\<!-- TYPING ANIMATION -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:07111F,25:142D4E,55:275D75,80:3B9C9A,100:67E8D1&text=VenturePilot&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=STRATEGIC%20INTELLIGENCE%20PLATFORM&descSize=17&descAlignY=60&animation=fadeIn" />
 
-\<a href="[https://github.com/haniaeman2026-pixel/VenturePilot](https://github.com/haniaeman2026-pixel/VenturePilot)">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=67E8D1&center=true&vCenter=true&width=750&lines=AI-Powered+Startup+Strategy;Six+Specialized+AI+Agents;Intelligent+Business+Analysis;From+Startup+Idea+to+Strategic+Direction](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=900\&color=67E8D1\&center=true\&vCenter=true\&width=750\&lines=AI-Powered+Startup+Strategy;Six+Specialized+AI+Agents;Intelligent+Business+Analysis;From+Startup+Idea+to+Strategic+Direction)" alt="Typing SVG" />
-\</a>
+<!-- TYPING ANIMATION -->
 
-\<br/>
+<a href="https://github.com/haniaeman2026-pixel/VenturePilot">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=67E8D1&center=true&vCenter=true&width=750&lines=AI-Powered+Startup+Strategy;Six+Specialized+AI+Agents;Intelligent+Business+Analysis;From+Startup+Idea+to+Strategic+Direction" alt="Typing SVG" />
+</a>
 
-**Turning ambitious startup ideas into structured, intelligent business strategies.**
+<br/>
 
-\<br/>
+<strong>Turning ambitious startup ideas into structured, intelligent business strategies.</strong>
 
-\<a href="[https://github.com/haniaeman2026-pixel/VenturePilot](https://github.com/haniaeman2026-pixel/VenturePilot)">
-&#x20; \<img src="[https://img.shields.io/badge/PROJECT-VenturePilot-0D9488?style=for-the-badge&logo=rocket&logoColor=white](https://img.shields.io/badge/PROJECT-VenturePilot-0D9488?style=for-the-badge\&logo=rocket\&logoColor=white)" />
-\</a>
-\<img src="[https://img.shields.io/badge/AI-Groq-F55036?style=for-the-badge&logo=groq&logoColor=white](https://img.shields.io/badge/AI-Groq-F55036?style=for-the-badge\&logo=groq\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/ORCHESTRATION-LangGraph-2563EB?style=for-the-badge](https://img.shields.io/badge/ORCHESTRATION-LangGraph-2563EB?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/BACKEND-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/BACKEND-FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />
+<br/><br/>
 
-\<br/>\<br/>
+<img src="https://img.shields.io/badge/PROJECT-VenturePilot-0D9488?style=for-the-badge&logo=rocket&logoColor=white" />
+<img src="https://img.shields.io/badge/AI-Groq-F55036?style=for-the-badge&logo=groq&logoColor=white" />
+<img src="https://img.shields.io/badge/ORCHESTRATION-LangGraph-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/BACKEND-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 
-[Overview](#-overview) •
-[Features](#-key-features) •
-[Architecture](#-architecture) •
-[Installation](#-installation) •
-[Technology](#-technology-stack)
+<br/><br/>
 
-\</div>
+<a href="#-overview">Overview</a> •
+<a href="#-key-features">Features</a> •
+<a href="#-architecture">Architecture</a> •
+<a href="#-installation">Installation</a> •
+<a href="#-technology-stack">Technology</a>
+
+</div>
 
 ---
 
@@ -45,72 +44,72 @@ The platform provides a unified workspace where startup ideas can be explored, a
 
 ## ◈ Key Features
 
-\<table>
-\<tr>
-\<td width="50%">
+<table>
+<tr>
+<td width="50%">
 
 ### 🤖 Multi-Agent Intelligence
 
 A coordinated system of six specialist AI agents working through structured workflows.
 
-\</td>
-\<td width="50%">
+</td>
+<td width="50%">
 
 ### 📊 Market Intelligence
 
 Explore market opportunities, industry context, and startup validation.
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%">
+</td>
+</tr>
+<tr>
+<td width="50%">
 
 ### 💹 Financial Studio
 
 Organize financial analysis and business planning insights.
 
-\</td>
-\<td width="50%">
+</td>
+<td width="50%">
 
 ### 🛡️ Risk Center
 
 Identify potential business risks and strategic challenges.
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%">
+</td>
+</tr>
+<tr>
+<td width="50%">
 
 ### 📑 Report Generation
 
 Generate structured strategy reports with PDF support.
 
-\</td>
-\<td width="50%">
+</td>
+<td width="50%">
 
 ### 🧠 Knowledge Base
 
 Use organized business knowledge resources to support analysis.
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%">
+</td>
+</tr>
+<tr>
+<td width="50%">
 
 ### ⚙️ Workflow Controls
 
 Manage strategy workflow execution and application state.
 
-\</td>
-\<td width="50%">
+</td>
+<td width="50%">
 
 ### 📚 Strategy History
 
 Keep track of previously saved strategy work.
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ## ◈ AI Agent Ecosystem
 
@@ -129,17 +128,17 @@ Each agent contributes to the overall strategic analysis process.
 
 ## ◈ Platform Modules
 
-| Module              | Purpose                               |
-| :------------------ | :------------------------------------ |
-| Command Center      | Main strategic intelligence workspace |
-| Agent Network       | Specialist AI agent overview          |
-| Market Intelligence | Market and opportunity analysis       |
-| Financial Studio    | Financial planning insights           |
-| Risk Center         | Business risk assessment              |
-| Knowledge Base      | Business reference resources          |
-| Reports Center      | Strategy report management            |
-| Strategy History    | Saved strategy records                |
-| Settings            | Application configuration             |
+| Module | Purpose |
+|:---|:---|
+| Command Center | Main strategic intelligence workspace |
+| Agent Network | Specialist AI agent overview |
+| Market Intelligence | Market and opportunity analysis |
+| Financial Studio | Financial planning insights |
+| Risk Center | Business risk assessment |
+| Knowledge Base | Business reference resources |
+| Reports Center | Strategy report management |
+| Strategy History | Saved strategy records |
+| Settings | Application configuration |
 
 ## ◈ Architecture
 
@@ -171,22 +170,22 @@ flowchart TD
 
 ## ◈ Technology Stack
 
-\<div align="center">
+<div align="center">
 
-| Technology | Application                  |
-| :--------- | :--------------------------- |
-| Python     | Core application development |
-| FastAPI    | Backend API framework        |
-| LangGraph  | Agent workflow orchestration |
-| Groq       | AI model integration         |
-| SQLite     | Data persistence             |
-| Pydantic   | Data validation              |
-| ReportLab  | PDF report generation        |
-| HTML5      | Frontend structure           |
-| CSS3       | Dashboard styling            |
-| JavaScript | Frontend interactions        |
+| Technology | Application |
+|:---|:---|
+| Python | Core application development |
+| FastAPI | Backend API framework |
+| LangGraph | Agent workflow orchestration |
+| Groq | AI model integration |
+| SQLite | Data persistence |
+| Pydantic | Data validation |
+| ReportLab | PDF report generation |
+| HTML5 | Frontend structure |
+| CSS3 | Dashboard styling |
+| JavaScript | Frontend interactions |
 
-\</div>
+</div>
 
 ## ◈ Project Structure
 
@@ -299,15 +298,15 @@ python -m pytest tests/
 
 ## ◈ Dashboard Preview
 
-\<div align="center">
+<div align="center">
 
-\<!-- Add your actual dashboard screenshot to docs/screenshots/command-center.png -->
+<!-- Add your actual dashboard screenshot to docs/screenshots/command-center.png -->
 
-\<img src="docs/screenshots/command-center.png" width="100%" alt="VenturePilot AI Command Center Dashboard" />
+<img src="docs/screenshots/command-center.png" width="100%" alt="VenturePilot AI Command Center Dashboard" />
 
 **VenturePilot — Strategic Intelligence Command Center**
 
-\</div>
+</div>
 
 ## ◈ Future Development
 
@@ -333,26 +332,28 @@ VenturePilot aims to bring intelligent strategy development into one coordinated
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=0:67E8D1,50:3B82F6,100:8B5CF6](https://capsule-render.vercel.app/api?type=rect\&height=3\&color=0:67E8D1,50:3B82F6,100:8B5CF6)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:67E8D1,50:3B82F6,100:8B5CF6" />
 
 ### Built with Intelligence. Designed for Innovation.
 
 **If you find this project interesting, consider giving the repository a ⭐**
 
-\<br/>
+<br/>
 
-\<!-- ANIMATED DEVELOPER CREDIT -->
+<!-- ANIMATED DEVELOPER CREDIT -->
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1000&color=67E8D1&center=true&vCenter=true&width=650&lines=Developed+by+Hania+Eman;Building+Intelligent+AI+Experiences](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=24\&duration=2500\&pause=1000\&color=67E8D1\&center=true\&vCenter=true\&width=650\&lines=Developed+by+Hania+Eman;Building+Intelligent+AI+Experiences)" alt="Developed by Hania Eman" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1000&color=67E8D1&center=true&vCenter=true&width=650&lines=Developed+by+Hania+Eman;Building+Intelligent+AI+Experiences" alt="Developed by Hania Eman" />
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/haniaeman2026-pixel](https://github.com/haniaeman2026-pixel)">   \<img src="[https://img.shields.io/badge/GitHub-Hania%20Eman-111827?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Hania%20Eman-111827?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="https://github.com/haniaeman2026-pixel">
+<img src="https://img.shields.io/badge/GitHub-Hania%20Eman-111827?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:67E8D1,35:275D75,70:142D4E,100:07111F&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:67E8D1,35:275D75,70:142D4E,100:07111F\&height=120\&section=footer)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:67E8D1,35:275D75,70:142D4E,100:07111F&height=120&section=footer" />
 
-\</div>
+</div>
